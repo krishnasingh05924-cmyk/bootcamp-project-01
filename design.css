@@ -1,0 +1,62 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border box;
+}
+
+.navbar{
+    background-color: lightblue;
+    height: 60px;
+padding-right: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logoDiv{
+    display: flex;
+    align-items: center;
+    gap: 10px;;
+}
+.logoDiv img{
+    height: 35px;
+}
+.navlink a{
+    text-decoration: none;
+    color: black;
+    font-size: 10px;
+    padding-left: 15px;
+}
+.navBtn button{
+    border: none;
+    background: white;
+    color: rgb(63, 63, 205);
+    padding: 10px 20px;
+    border: 1px solid blue;
+    border-radius: 2000px;
+}
+.navBtn a{
+    background-color: blue;
+    padding: 10px 20px;
+    border-radius: 50px;
+}
+.hero{
+    padding: 20px 30px;
+    background-color: rgb(237, 233, 233);
+}
+.info{
+    display: flex;
+    padding-bottom: 30px;
+}
+.heroheading{
+    width: 600px;
+}
+.webInfo{
+padding-bottom: 30px;
+background-color: aqua;
+}
+.heroimg{
+    width: 145px;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 50px;
+}
